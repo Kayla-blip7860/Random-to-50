@@ -12,7 +12,7 @@ import kotlin.random.Random
 
 class MainActivity : AppCompatActivity() {
 
-    //Declaration of variables
+    //Declaration of variable
     private var randomNumber: Int = 0
     private var guessNumber: EditText? = null
     private var responseTxt: TextView? = null
